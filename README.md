@@ -29,6 +29,24 @@ Abre la URL que muestra Vite (por defecto http://localhost:5173).
   ORÁCULO-TOTAL ayuda… enterrando la verdad en ruido.
 - **Templo de Zenit, 902** — puzle: abre el sello con glifos de movimiento abstracto; la
   IA-RACIONADA solo permite 3 consultas.
+- **Puerto de Miasma, 1665** — verificación: la plaga incuba oculta y la **IA-PROPAGANDA**
+  responde siempre… pero sobre los distritos con corona 👑 jamás admite un problema.
+  Inspecciona 🔍 antes de gastar los cordones 🚧 y protege el palacio.
+- **Valle Mudo, 1120** — ingenio puro: gira las tuberías para restaurar el acueducto.
+  Con **SILENCIO-TOTAL** la IA está prohibida: pulsar `A` tres veces acaba en destierro.
+
+## Campaña de rol paralela
+
+Desde el mapa, el botón **📜 CAMPAÑA DE ROL** abre una aventura de decisiones con situaciones
+interesantes y absurdas (la espuma de cerveza que se sindicaliza, el Ministerio de Existencia,
+la IA-BETA atrapada en un espejo). Eliges ruta de tres maneras:
+
+- **Seleccionando** una opción con clic.
+- **Escribiendo** lo que quieres hacer (busca palabras clave; también valen "1", "dos"…).
+- **Hablando** con el botón 🎤 (Web Speech API, requiere Chrome/Edge y micrófono).
+
+Tus decisiones acumulan 🧠 Lógica, 🌀 Caos y 🎭 Carisma, y hay 7 finales + 2 secretos que solo
+se descubren escribiendo o diciendo la palabra justa.
 
 ## Build de producción
 

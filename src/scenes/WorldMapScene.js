@@ -15,6 +15,16 @@ export class WorldMapScene extends Phaser.Scene {
       fontSize: '15px', color: '#c9d7e8',
     }).setOrigin(0.5);
 
+    // Acceso a la campaña de rol paralela (decisiones por texto, voz o selección).
+    const campBtn = this.add.rectangle(w / 2, h - 130, 480, 46, 0x9b59b6, 0.9)
+      .setStrokeStyle(2, 0xffffff).setInteractive({ useHandCursor: true });
+    this.add.text(w / 2, h - 130, '📜 CAMPAÑA DE ROL — escribe, habla o elige tu ruta', {
+      fontSize: '16px', color: '#ffffff', fontStyle: 'bold',
+    }).setOrigin(0.5);
+    campBtn.on('pointerover', () => campBtn.setScale(1.04));
+    campBtn.on('pointerout', () => campBtn.setScale(1));
+    campBtn.on('pointerdown', () => this.scene.start('CampaignScene'));
+
     const detalle = this.add.text(w / 2, h - 70, 'Pasa el cursor sobre un mundo…', {
       fontSize: '15px', color: '#c9d7e8', align: 'center', wordWrap: { width: w - 120 }, lineSpacing: 4,
     }).setOrigin(0.5);

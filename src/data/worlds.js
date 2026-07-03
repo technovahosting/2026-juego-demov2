@@ -22,9 +22,10 @@ export const VARIANTES_IA = {
   IA_PROPAGANDA: {
     nombre: 'IA-PROPAGANDA',
     pais: 'Imperio de la Verdad Única',
-    regla: 'La IA responde siempre… lo que le conviene al Imperio. Debes verificar cada dato.',
+    regla: 'La IA responde siempre… lo que le conviene al Imperio. Sobre los distritos con ' +
+      'corona 👑 jamás admite un problema. Debes verificar cada dato.',
     consultas: Infinity,
-    ruido: true,
+    ruido: false,
   },
   SILENCIO_TOTAL: {
     nombre: 'SILENCIO-TOTAL',
@@ -60,18 +61,20 @@ export const WORLDS = [
     id: 'plaga',
     nombre: 'Puerto de Miasma, año 1665',
     variante: 'IA_PROPAGANDA',
-    desc: 'Una plaga avanza y la IA imperial niega que exista. (Próximamente)',
-    escena: null,
+    desc: 'Una plaga incuba en los distritos y la IA imperial jura que todo está limpio… ' +
+      'sobre todo donde hay corona. Inspecciona, desconfía y pon cordones sanitarios.',
+    escena: 'PropagandaScene',
     color: 0x27ae60,
-    desbloqueado: false,
+    desbloqueado: true,
   },
   {
     id: 'silencio',
     nombre: 'Valle Mudo, año 1120',
     variante: 'SILENCIO_TOTAL',
-    desc: 'Reconstruye el acueducto sin una sola consulta. (Próximamente)',
-    escena: null,
+    desc: 'Reconstruye el acueducto girando sus tuberías. Aquí la IA está prohibida: ' +
+      'susurrarle a tu muñeca tiene consecuencias.',
+    escena: 'SilenceScene',
     color: 0x95a5a6,
-    desbloqueado: false,
+    desbloqueado: true,
   },
 ];

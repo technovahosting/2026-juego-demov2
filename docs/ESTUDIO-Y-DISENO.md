@@ -73,8 +73,35 @@ Cada mundo/país del pasado adoptó la IA de forma exagerada y distinta. La **mi
   abstracto** (desplazamientos no evidentes tipo salto de caballo, eco vertical, reflejo):
   hay que deducir qué hace cada glifo o gastar una de las 3 consultas de la IA-RACIONADA, que
   calcula la jugada óptima por BFS.
-- **Puerto de Miasma, 1665** y **Valle Mudo, 1120** — diseñados en datos, pendientes de escena
-  (plaga negada por la IA-PROPAGANDA; acueducto sin IA).
+- **Puerto de Miasma, 1665 (verificación)** — La plaga incuba oculta en una cuadrícula de
+  distritos y se contagia entre vecinos. La **IA-PROPAGANDA** responde sin límite, pero sobre
+  los distritos con corona 👑 (contribuyentes del Imperio) SIEMPRE dice «limpio»: la mecánica
+  es aprender el sesgo, gastar las 3 inspecciones 🔍 en verificar lo que la IA jura, y colocar
+  los 6 cordones sanitarios 🚧 donde de verdad hace falta antes de que la plaga toque el
+  palacio (35 s, con erupciones ocultas a los 12/20/28 s).
+- **Valle Mudo, 1120 (ingenio puro)** — Acueducto de tuberías rotables (rectas y codos, clic =
+  girar 90°): lleva el agua del manantial a la aldea, con flujo calculado por BFS y camino
+  solución garantizado. Con **SILENCIO-TOTAL** no hay panel de IA: pulsar [A] provoca avisos
+  crecientes de los guardias y, a la tercera, el destierro (derrota). El mundo enseña por
+  contraste: es el único donde la ayuda no existe y no se echa de menos.
+
+### Campaña de rol paralela (modo narrativo)
+
+Junto a las misiones del mapa existe una **campaña de decisiones** al estilo ficción
+interactiva, fiel al tono del manhwa: situaciones interesantes y absurdas a la vez, donde la
+reacción exagerada del mundo ante el protagonista es el chiste.
+
+- **Tres formas de decidir**: clic en una opción, **texto libre** (se detectan palabras clave,
+  con narrador que improvisa si no entiende) y **voz** (Web Speech API en es-ES).
+- **Tres rutas** desde la Taberna del Búfer Desbordado: el Gremio Cervecero (la espuma cobra
+  conciencia y se sindicaliza), el Ministerio de Existencia (el Formulario 0 solo se entrega a
+  quien ya existe) y el Espejo IA-BETA (una IA regional atrapada en su propia EULA de piedra).
+- **Rasgos acumulables**: 🧠 Lógica, 🌀 Caos, 🎭 Carisma — cada decisión los altera y se
+  muestran siempre en pantalla.
+- **7 finales + 2 secretos** que solo se activan escribiendo/diciendo la palabra exacta
+  ("sudo", "excavar" — guiño al grillo topo del manhwa).
+- Contenido en `src/data/campaign.js` (grafo de nodos, sin lógica); motor en
+  `src/scenes/CampaignScene.js` (DOM de Phaser para el `<input>` real).
 
 ### Herramientas instaladas
 
@@ -99,8 +126,10 @@ src/scenes/PuzzleScene.js   Puzle de movimientos abstractos con glifos
 
 ### Hoja de ruta
 
-1. Implementar IA-PROPAGANDA (Puerto de Miasma): minijuego de verificación de afirmaciones.
-2. Implementar SILENCIO-TOTAL (Valle Mudo): puzle de acueducto sin ayudas.
+1. ~~Implementar IA-PROPAGANDA (Puerto de Miasma)~~ ✔ hecho (2026-07-03).
+2. ~~Implementar SILENCIO-TOTAL (Valle Mudo)~~ ✔ hecho (2026-07-03).
 3. Economía tipo manhwa: cada misión da "reputación" que desbloquea mundos en orden.
 4. Retratos y "100 caras de Darío": reacciones exageradas al ganar/perder.
 5. Sonido (Web Audio) y guardado en localStorage.
+6. Más nodos y rutas en la campaña de rol; conectar sus rasgos (Lógica/Caos/Carisma) con
+   ventajas en las misiones del mapa.
