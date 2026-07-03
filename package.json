@@ -1,0 +1,17 @@
+{
+  "name": "el-mejor-ingeniero-de-sistemas",
+  "version": "0.1.0",
+  "description": "Juego demo: un ingeniero de sistemas viaja al pasado y usa versiones extremas de IA según el país para salvar mundos catastróficos o resolver puzles abstractos.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
